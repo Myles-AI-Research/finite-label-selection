@@ -1,5 +1,7 @@
 # Unbiased Candidate Selection with Finite Labels and Shared Randomness
 
+[简体中文](README.zh.md)
+
 [Read the paper (PDF)](paper/output/pdf/finite-labels-en.pdf) · [LaTeX source](paper/paper.tex) · [Rebuild the preprint](paper/BUILD.md) · [Lean proofs](lean/README.md) · [Rational certificates](paper/LEAN.md) · [Reproduce the math](paper/README.md) · [CPU](runtime/README.md) · [GPU](runtime/GPU.md) · [MIT and CC BY 4.0](LICENSING.md)
 
 A language model can propose several possible next tokens. A verifier can reuse one of them or sample a replacement, but every token must still appear with exactly the probability assigned by the target model. How much does the verifier lose when it sees only a short label for each proposal?
